@@ -11,7 +11,4 @@ Joins the Telegram channels found in a text file or URL. If the list has statuse
 ## Warning
 
 - Automated joining can get your account limited or banned. Use a spare account.
-- Many listed channels share stolen data. Do not download, open or use it.
-- For security research and education only.
-
 

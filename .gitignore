@@ -1,0 +1,5 @@
+config.txt
+*.session
+*.session-journal
+done.txt
+__pycache__/
